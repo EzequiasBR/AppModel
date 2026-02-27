@@ -2,7 +2,7 @@
 
 FastAPI service that:
 
-- loads `fusion_advanced_rank1/2/3.pkl` at startup,
+- loads `fusion_advanced_rank1/2/3.pkl`  at startup,
 - builds weighted ensemble scores (`0.5 / 0.3 / 0.2`),
 - applies balancing constraints (25 even, 25 odd, 5 per decade),
 - returns a 50-number game.
