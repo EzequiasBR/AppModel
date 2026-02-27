@@ -1,0 +1,2 @@
+"""Lotomodel IA API package."""
+
